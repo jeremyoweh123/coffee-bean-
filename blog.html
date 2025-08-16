@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog - Coffee Beans</title>
+  <link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+  
+
+  <main>
+    <section class="blog-section">
+      <article class="blog-post">
+        <h2>☕ How We Roast Our Beans</h2>
+        <p class="blog-date">Posted on May 10, 2025</p>
+        <p>
+          Discover the journey from green bean to your cup. Learn about our small-batch roasting method and why it makes all the difference.
+        </p>
+        <a href="blog2 .html">Read more →</a>
+
+      </article>
+
+      <article class="blog-post">
+        <h2>🌱 Sustainable Coffee: What It Means</h2>
+        <p class="blog-date">Posted on April 22, 2025</p>
+        <p>
+          Sustainability isn't a buzzword here. Find out how Coffee Beans supports ethical farming and eco-friendly packaging.
+        </p>
+        <a href="#">Read more →</a>
+      </article>
+
+      <article class="blog-post">
+        <h2>🎤 Open Mic Fridays Are Back!</h2>
+        <p class="blog-date">Posted on March 15, 2025</p>
+        <p>
+          Come for the coffee, stay for the vibes. Every Friday night, we host local talent in our cozy lounge.
+        </p>
+        <a href="#">Read more →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Coffee Beans</p>
+  </footer>
+
+  <!-- Add JavaScript below -->
+  <script>
+    document.querySelectorAll('.read-more').forEach(function(link, index) {
+      link.addEventListener('click', function(event) {
+        event.preventDefault(); // Stop the link from navigating
+        const titles = [
+          "How We Roast Our Beans",
+          "Sustainable Coffee: What It Means",
+          "Open Mic Fridays Are Back!"
+        ];
+        alert("You clicked: " + titles[index] + "\n(Feature coming soon!)");
+      });
+    });
+  </script>
+</body>
+</html>

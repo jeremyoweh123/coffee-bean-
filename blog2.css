@@ -1,0 +1,82 @@
+/* === Reset & Base Styles === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f1ee;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* === Header Styles === */
+header {
+  background-color: #3e2723;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* === Read More Section === */
+.read-more-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fffdf9;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.read-more-section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #4b3832;
+}
+
+.read-more-section p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+#read-more-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #6b4f4f;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
